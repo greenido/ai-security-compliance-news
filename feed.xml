@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Why Legacy GRC Fails Enterprise AI Governance</title>
+    <link>https://aicybersecurity.news/posts/2026-11-28-why-legacy-grc-fails-enterprise-ai-governance.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-28-why-legacy-grc-fails-enterprise-ai-governance.html</guid>
+    <description>Traditional GRC tools were built for static systems, not dynamic AI. Here is why legacy compliance frameworks are breaking down and how to adapt.</description>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Why Legacy GRC Is Failing the Enterprise AI Era</title>
     <link>https://aicybersecurity.news/posts/2026-11-27-why-legacy-grc-is-failing-the-enterprise-ai-era.html</link>
@@ -172,16 +181,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-11-navigating-soc-2-iso-27001-automation-2026.html</guid>
     <description>Continuous evidence collection is redefining audit prep. Here is how modern compliance automation platforms streamline SOC 2 and ISO 27001 readiness in 2026.</description>
     <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>AI-Driven GRC: The New Playbook for Audits</title>
-    <link>https://aicybersecurity.news/posts/2026-11-10-ai-driven-grc-the-new-playbook-for-audits.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-10-ai-driven-grc-the-new-playbook-for-audits.html</guid>
-    <description>Rivial Data Security introduces Rivial.ai to automate heavy-lifting GRC workloads. Explore the practical implications for SOC 2, ISO 27001, and audit teams.</description>
-    <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
     <category>Security</category>
     <category>Compliance</category>
   </item>

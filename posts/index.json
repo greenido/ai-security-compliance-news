@@ -1,5 +1,30 @@
 [
   {
+    "title": "Why Legacy GRC Fails Enterprise AI Governance",
+    "slug": "2026-11-28-why-legacy-grc-fails-enterprise-ai-governance",
+    "date": "2026-11-28",
+    "excerpt": "Traditional GRC tools were built for static systems, not dynamic AI. Here is why legacy compliance frameworks are breaking down and how to adapt.",
+    "tags": [
+      "AI Governance",
+      "Enterprise AI",
+      "GRC",
+      "Risk Management",
+      "Compliance"
+    ],
+    "categories": [
+      "AI",
+      "Compliance"
+    ],
+    "hasCTA": false,
+    "wordCount": 588,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1515788909301-3cfe52ab6bdd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwyfHxjcmFja2luZ3xlbnwxfDB8fHwxNzk1OTAzMDI2fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "dried up soil",
+      "credit": "Jo Van de kerkhove",
+      "color": "#c0a6a6"
+    }
+  },
+  {
     "title": "Why Legacy GRC Is Failing the Enterprise AI Era",
     "slug": "2026-11-27-why-legacy-grc-is-failing-the-enterprise-ai-era",
     "date": "2026-11-27",
