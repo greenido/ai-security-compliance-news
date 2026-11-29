@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI SOC 2 Shift: Socify.ai Expansion Signals Growth</title>
+    <link>https://aicybersecurity.news/posts/2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth.html</guid>
+    <description>Socify.ai hits 300 clients, highlighting growing adoption of AI-powered SOC 2 compliance automation across tech and security-focused organizations.</description>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Why Legacy GRC Fails Enterprise AI Governance</title>
     <link>https://aicybersecurity.news/posts/2026-11-28-why-legacy-grc-fails-enterprise-ai-governance.html</link>
@@ -172,15 +181,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-12-soc-2-iso-27001-compliance-automation-trends.html</guid>
     <description>As compliance automation tools advance in 2026, IT leaders can move beyond manual audits. Explore how platforms optimize SOC 2 and ISO 27001 evidence collection.</description>
     <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Navigating SOC 2 and ISO 27001 Automation in 2026</title>
-    <link>https://aicybersecurity.news/posts/2026-11-11-navigating-soc-2-iso-27001-automation-2026.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-11-navigating-soc-2-iso-27001-automation-2026.html</guid>
-    <description>Continuous evidence collection is redefining audit prep. Here is how modern compliance automation platforms streamline SOC 2 and ISO 27001 readiness in 2026.</description>
-    <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>Compliance</category>
   </item>

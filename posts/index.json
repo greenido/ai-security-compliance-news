@@ -1,5 +1,30 @@
 [
   {
+    "title": "AI SOC 2 Shift: Socify.ai Expansion Signals Growth",
+    "slug": "2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth",
+    "date": "2026-11-29",
+    "excerpt": "Socify.ai hits 300 clients, highlighting growing adoption of AI-powered SOC 2 compliance automation across tech and security-focused organizations.",
+    "tags": [
+      "SOC 2",
+      "Compliance Automation",
+      "AI Security",
+      "Audit Readiness",
+      "Trust Services Criteria"
+    ],
+    "categories": [
+      "AI",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 557,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1682447278584-aeddb64620ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxnZW9tZXRyaWMlMjBnbGFzc3xlbnwxfDB8fHwxNzk1OTg5NDk1fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "a close up of a wall made of glass",
+      "credit": "Edvin Vasilionok",
+      "color": "#407373"
+    }
+  },
+  {
     "title": "Why Legacy GRC Fails Enterprise AI Governance",
     "slug": "2026-11-28-why-legacy-grc-fails-enterprise-ai-governance",
     "date": "2026-11-28",
