@@ -1,5 +1,30 @@
 [
   {
+    "title": "Weight2Shell: Hardware-Targeted AI Backdoors Exposed",
+    "slug": "2026-12-01-weight2shell-hardware-targeted-ai-backdoors",
+    "date": "2026-12-01",
+    "excerpt": "Researchers have disclosed Weight2Shell, demonstrating how identical AI model weights can produce different behavior on targeted hardware, challenging standard AI security assumptions.",
+    "tags": [
+      "Weight2Shell",
+      "AI Security",
+      "Model Integrity",
+      "Cybersecurity",
+      "Threat Intelligence"
+    ],
+    "categories": [
+      "AI",
+      "Security"
+    ],
+    "hasCTA": false,
+    "wordCount": 587,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1666816584311-ba40d5299760?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHx0YXJnZXRlZCUyMGJhY2tkb29yc3xlbnwxfDB8fHwxNzk2MTAyMjkzfDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "a bird on a stick",
+      "credit": "Balint Mendlik",
+      "color": "#c0d9a6"
+    }
+  },
+  {
     "title": "AI SOC 2 Shift: Socify.ai Expansion Signals Growth",
     "slug": "2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth",
     "date": "2026-11-29",

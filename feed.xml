@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Weight2Shell: Hardware-Targeted AI Backdoors Exposed</title>
+    <link>https://aicybersecurity.news/posts/2026-12-01-weight2shell-hardware-targeted-ai-backdoors.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-01-weight2shell-hardware-targeted-ai-backdoors.html</guid>
+    <description>Researchers have disclosed Weight2Shell, demonstrating how identical AI model weights can produce different behavior on targeted hardware, challenging standard AI security assumptions.</description>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+  </item>
   <item>
     <title>AI SOC 2 Shift: Socify.ai Expansion Signals Growth</title>
     <link>https://aicybersecurity.news/posts/2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth.html</link>
@@ -172,15 +181,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-13-top-hipaa-compliance-software-2026-buyer-guide.html</guid>
     <description>CyberSecurityNews ranked the best HIPAA compliance platforms of 2026. Here is what IT and compliance teams need to know to automate controls and bridge HIPAA with SOC 2.</description>
     <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>SOC 2 &amp; ISO 27001: 2026 Compliance Automation Trends</title>
-    <link>https://aicybersecurity.news/posts/2026-11-12-soc-2-iso-27001-compliance-automation-trends.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-12-soc-2-iso-27001-compliance-automation-trends.html</guid>
-    <description>As compliance automation tools advance in 2026, IT leaders can move beyond manual audits. Explore how platforms optimize SOC 2 and ISO 27001 evidence collection.</description>
-    <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>Compliance</category>
   </item>
