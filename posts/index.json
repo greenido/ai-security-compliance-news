@@ -1,5 +1,49 @@
 [
   {
+    "title": "Critical WP Rocket Bug Under Active Attack: Patch Now",
+    "slug": "2026-12-02-critical-wp-rocket-bug-under-active-attack-patch-now",
+    "date": "2026-12-02",
+    "excerpt": "A critical 9.8 CVSS flaw in the WP Rocket WordPress plugin is being actively exploited in the wild. Learn how CVE-2026-125812 enables RCE and what IT teams must do now.",
+    "tags": [
+      "WordPress Security",
+      "WP Rocket",
+      "CVE-2026-125812",
+      "Remote Code Execution",
+      "Vulnerability Management"
+    ],
+    "categories": [
+      "Security",
+      "IT Ops"
+    ],
+    "hasCTA": false,
+    "wordCount": 714
+  },
+  {
+    "title": "Gate Achieves SOC 2 Type II: Key Compliance Lessons",
+    "slug": "2026-12-02-gate-achieves-soc-2-type-ii-key-compliance-lessons",
+    "date": "2026-12-02",
+    "excerpt": "Gate has completed its independent SOC 2 Type II audit, validating operational controls. Discover practical takeaways for compliance teams elevating their security posture.",
+    "tags": [
+      "SOC 2",
+      "Compliance",
+      "Information Security",
+      "Auditing",
+      "Risk Management"
+    ],
+    "categories": [
+      "Security",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 583,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1581612964385-05b6ec6fd4b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwyfHxtb25vbGl0aGljJTIwc3RvbmV8ZW58MXwwfHx8MTc5NjIxNTU1Nnww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "gray rock formation on brown sand during daytime",
+      "credit": "The AIRDEEz",
+      "color": "#f3f3f3"
+    }
+  },
+  {
     "title": "Weight2Shell: Hardware-Targeted AI Backdoors Exposed",
     "slug": "2026-12-01-weight2shell-hardware-targeted-ai-backdoors",
     "date": "2026-12-01",

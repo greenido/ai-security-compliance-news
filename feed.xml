@@ -5,8 +5,26 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Critical WP Rocket Bug Under Active Attack: Patch Now</title>
+    <link>https://aicybersecurity.news/posts/2026-12-02-critical-wp-rocket-bug-under-active-attack-patch-now.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-02-critical-wp-rocket-bug-under-active-attack-patch-now.html</guid>
+    <description>A critical 9.8 CVSS flaw in the WP Rocket WordPress plugin is being actively exploited in the wild. Learn how CVE-2026-125812 enables RCE and what IT teams must do now.</description>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Security</category>
+    <category>IT Ops</category>
+  </item>
+  <item>
+    <title>Gate Achieves SOC 2 Type II: Key Compliance Lessons</title>
+    <link>https://aicybersecurity.news/posts/2026-12-02-gate-achieves-soc-2-type-ii-key-compliance-lessons.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-02-gate-achieves-soc-2-type-ii-key-compliance-lessons.html</guid>
+    <description>Gate has completed its independent SOC 2 Type II audit, validating operational controls. Discover practical takeaways for compliance teams elevating their security posture.</description>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Weight2Shell: Hardware-Targeted AI Backdoors Exposed</title>
     <link>https://aicybersecurity.news/posts/2026-12-01-weight2shell-hardware-targeted-ai-backdoors.html</link>
@@ -165,24 +183,6 @@
     <pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Security</category>
-  </item>
-  <item>
-    <title>UnrealIRCd Flaw Under Attack: CISA Issues KEV Warning</title>
-    <link>https://aicybersecurity.news/posts/2026-11-14-unrealircd-flaw-under-attack-cisa-warning.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-14-unrealircd-flaw-under-attack-cisa-warning.html</guid>
-    <description>A high-severity command injection bug in UnrealIRCd is facing active exploitation, prompting CISA to mandate rapid remediation across enterprise environments.</description>
-    <pubDate>Sat, 14 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>IT Ops</category>
-  </item>
-  <item>
-    <title>Top HIPAA Compliance Software in 2026: Key Buyer Guide</title>
-    <link>https://aicybersecurity.news/posts/2026-11-13-top-hipaa-compliance-software-2026-buyer-guide.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-13-top-hipaa-compliance-software-2026-buyer-guide.html</guid>
-    <description>CyberSecurityNews ranked the best HIPAA compliance platforms of 2026. Here is what IT and compliance teams need to know to automate controls and bridge HIPAA with SOC 2.</description>
-    <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
   </item>
   </channel>
 </rss>
