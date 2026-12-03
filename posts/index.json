@@ -1,5 +1,30 @@
 [
   {
+    "title": "Gate Earns SOC 2 Type II: What It Means for Audits",
+    "slug": "2026-12-03-gate-earns-soc-2-type-ii-compliance-audit-lessons",
+    "date": "2026-12-03",
+    "excerpt": "Gate has completed its independent SOC 2 Type II audit. Discover how continuous compliance frameworks help modern enterprises streamline audit readiness.",
+    "tags": [
+      "SOC 2",
+      "Compliance",
+      "Cybersecurity",
+      "Audit Readiness",
+      "Trust Services Criteria"
+    ],
+    "categories": [
+      "Security",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 625,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1544502062-f82887f03d1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxkYXJrJTIwc2hpZWxkJTIwZGlnaXRhbCUyMHByb3RlY3Rpb258ZW58MXwwfHx8MTc5NjMxNzA0Mnww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "silhouette of man",
+      "credit": "Joe Shields",
+      "color": "#f3f3f3"
+    }
+  },
+  {
     "title": "Critical WP Rocket Bug Under Active Attack: Patch Now",
     "slug": "2026-12-02-critical-wp-rocket-bug-under-active-attack-patch-now",
     "date": "2026-12-02",

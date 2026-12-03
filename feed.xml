@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Gate Earns SOC 2 Type II: What It Means for Audits</title>
+    <link>https://aicybersecurity.news/posts/2026-12-03-gate-earns-soc-2-type-ii-compliance-audit-lessons.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-03-gate-earns-soc-2-type-ii-compliance-audit-lessons.html</guid>
+    <description>Gate has completed its independent SOC 2 Type II audit. Discover how continuous compliance frameworks help modern enterprises streamline audit readiness.</description>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Critical WP Rocket Bug Under Active Attack: Patch Now</title>
     <link>https://aicybersecurity.news/posts/2026-12-02-critical-wp-rocket-bug-under-active-attack-patch-now.html</link>
@@ -174,15 +183,6 @@
     <category>AI</category>
     <category>Security</category>
     <category>IT Ops</category>
-  </item>
-  <item>
-    <title>Cursor Breach: Stolen Key Taints Claude Code Extension</title>
-    <link>https://aicybersecurity.news/posts/2026-11-15-cursor-breach-stolen-key-taints-claude-code-extension.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-15-cursor-breach-stolen-key-taints-claude-code-extension.html</guid>
-    <description>A stolen API key exposed in an upstream breach allowed attackers to distribute a trojanized Claude Code extension inside Cursor, exposing critical AI supply chain risks.</description>
-    <pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Security</category>
   </item>
   </channel>
 </rss>
