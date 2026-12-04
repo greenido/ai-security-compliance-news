@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Unified Audits: Mastering SOC 2, ISO, and AI Governance</title>
+    <link>https://aicybersecurity.news/posts/2026-12-04-unified-audits-soc-2-iso-ai-governance.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-04-unified-audits-soc-2-iso-ai-governance.html</guid>
+    <description>Unified auditing models are tackling audit fatigue by bridging SOC 2, ISO, PCI DSS, and AI governance into a cohesive, consolidated compliance strategy.</description>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Gate Earns SOC 2 Type II: What It Means for Audits</title>
     <link>https://aicybersecurity.news/posts/2026-12-03-gate-earns-soc-2-type-ii-compliance-audit-lessons.html</link>
@@ -173,16 +182,6 @@
     <description>Stuck deciding between a SOC 2 Type I and Type II report? Here is how compliance leaders balance sales velocity, audit timelines, and Trust Services Criteria.</description>
     <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
     <category>Compliance</category>
-  </item>
-  <item>
-    <title>AI Agents Weaponize Software Patches at Machine Speed</title>
-    <link>https://aicybersecurity.news/posts/2026-11-16-ai-agents-weaponize-software-patches.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-16-ai-agents-weaponize-software-patches.html</guid>
-    <description>Adversaries are deploying autonomous multi-agent AI frameworks to reverse-engineer patches and execute exploits at unprecedented velocity, Google warns.</description>
-    <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Security</category>
-    <category>IT Ops</category>
   </item>
   </channel>
 </rss>

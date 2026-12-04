@@ -1,5 +1,30 @@
 [
   {
+    "title": "Unified Audits: Mastering SOC 2, ISO, and AI Governance",
+    "slug": "2026-12-04-unified-audits-soc-2-iso-ai-governance",
+    "date": "2026-12-04",
+    "excerpt": "Unified auditing models are tackling audit fatigue by bridging SOC 2, ISO, PCI DSS, and AI governance into a cohesive, consolidated compliance strategy.",
+    "tags": [
+      "SOC 2",
+      "ISO 27001",
+      "AI Governance",
+      "Compliance",
+      "Audit Management"
+    ],
+    "categories": [
+      "AI",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 678,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1532092677386-c4010b76dd2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwzfHxpbnRlcmxvY2tpbmd8ZW58MXwwfHx8MTc5NjQyMjUwNHww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "green leafed plants on gray concrete brick wall",
+      "credit": "Tim Johnson",
+      "color": "#a6a68c"
+    }
+  },
+  {
     "title": "Gate Earns SOC 2 Type II: What It Means for Audits",
     "slug": "2026-12-03-gate-earns-soc-2-type-ii-compliance-audit-lessons",
     "date": "2026-12-03",
