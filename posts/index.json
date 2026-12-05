@@ -1,5 +1,29 @@
 [
   {
+    "title": "Zero Exceptions: Inside Payrails' SOC 2 Type II Audit",
+    "slug": "2026-12-05-zero-exceptions-inside-payrails-soc-2-type-ii-audit",
+    "date": "2026-12-05",
+    "excerpt": "Payrails recently achieved a clean SOC 2 Type II audit report with zero exceptions, establishing a high benchmark for continuous security and modern fintech compliance.",
+    "tags": [
+      "SOC 2 Type II",
+      "Payrails",
+      "Fintech Compliance",
+      "Audit Readiness",
+      "Trust Services Criteria"
+    ],
+    "categories": [
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 652,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxiYWxhbmNlJTIwb3JkZXIlMjBhcmNoaXRlY3R1cmV8ZW58MXwwfHx8MTc5NjUwODMwOXww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "worm's-eye view photography of concrete building",
+      "credit": "Kimon Maritz",
+      "color": "#f3f3f3"
+    }
+  },
+  {
     "title": "Unified Audits: Mastering SOC 2, ISO, and AI Governance",
     "slug": "2026-12-04-unified-audits-soc-2-iso-ai-governance",
     "date": "2026-12-04",
