@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>200+ AI Services Fail China Security Audits in 2026</title>
+    <link>https://aicybersecurity.news/posts/2026-12-06-200-ai-services-fail-china-security-audits-in-2026.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-06-200-ai-services-fail-china-security-audits-in-2026.html</guid>
+    <description>In 2026 police inspections, over 200 AI services failed cybersecurity rules in China. Explore what this aggressive enforcement means for global compliance teams.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+  </item>
   <item>
     <title>Zero Exceptions: Inside Payrails&apos; SOC 2 Type II Audit</title>
     <link>https://aicybersecurity.news/posts/2026-12-05-zero-exceptions-inside-payrails-soc-2-type-ii-audit.html</link>
@@ -170,16 +179,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-18-how-modern-grc-ecosystems-tame-audit-sprawl.html</guid>
     <description>Learn how modern GRC ecosystems streamline compliance, eliminate audit sprawl, and simplify evidence collection across SOC 2, ISO 27001, and CMMC.</description>
     <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>MSPs Scale AI and Compliance Training: What Audits Demand</title>
-    <link>https://aicybersecurity.news/posts/2026-11-17-msps-scale-ai-compliance-training-audit-impact.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-17-msps-scale-ai-compliance-training-audit-impact.html</guid>
-    <description>Breach Secure Now partners with Climb Channel Solutions to expand AI and compliance training for MSPs. Here is what it means for your SOC 2 and ISO audits.</description>
-    <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
     <category>Security</category>
     <category>Compliance</category>
   </item>

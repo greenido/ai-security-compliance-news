@@ -1,5 +1,30 @@
 [
   {
+    "title": "200+ AI Services Fail China Security Audits in 2026",
+    "slug": "2026-12-06-200-ai-services-fail-china-security-audits-in-2026",
+    "date": "2026-12-06",
+    "excerpt": "In 2026 police inspections, over 200 AI services failed cybersecurity rules in China. Explore what this aggressive enforcement means for global compliance teams.",
+    "tags": [
+      "AI Security",
+      "Cybersecurity",
+      "Compliance",
+      "AI Governance",
+      "Regulatory Enforcement"
+    ],
+    "categories": [
+      "AI",
+      "Security"
+    ],
+    "hasCTA": false,
+    "wordCount": 620,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1758598497429-6eb3895d5bfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwzfHxmYWlsaW5nfGVufDF8MHx8fDE3OTY1OTQ5Njd8MA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "Man rubbing his face in front of laptop",
+      "credit": "Vitaly Gariev",
+      "color": "#a6c0c0"
+    }
+  },
+  {
     "title": "Zero Exceptions: Inside Payrails' SOC 2 Type II Audit",
     "slug": "2026-12-05-zero-exceptions-inside-payrails-soc-2-type-ii-audit",
     "date": "2026-12-05",
