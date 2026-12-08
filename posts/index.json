@@ -1,5 +1,31 @@
 [
   {
+    "title": "Sprinto Brings GRC Direct to Claude and ChatGPT",
+    "slug": "2026-12-08-sprinto-brings-grc-direct-to-claude-and-chatgpt",
+    "date": "2026-12-08",
+    "excerpt": "Sprinto has unveiled Model Context Protocol integration, bringing automated GRC operations directly into conversational AI assistants like Claude and ChatGPT.",
+    "tags": [
+      "GRC",
+      "Model Context Protocol",
+      "AI Automation",
+      "Compliance",
+      "Information Security"
+    ],
+    "categories": [
+      "AI",
+      "Compliance",
+      "Security"
+    ],
+    "hasCTA": false,
+    "wordCount": 538,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1509817312789-ad718caba3b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxicmlkZ2UlMjBhcmNoJTIwZ29sZGVufGVufDF8MHx8fDE3OTY3MDE5Nzh8MA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "people walking near red bridge on body of water during daytime photo",
+      "credit": "Eric Ward",
+      "color": "#f3d9d9"
+    }
+  },
+  {
     "title": "200+ AI Services Fail China Security Audits in 2026",
     "slug": "2026-12-06-200-ai-services-fail-china-security-audits-in-2026",
     "date": "2026-12-06",

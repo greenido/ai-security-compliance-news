@@ -5,8 +5,18 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sprinto Brings GRC Direct to Claude and ChatGPT</title>
+    <link>https://aicybersecurity.news/posts/2026-12-08-sprinto-brings-grc-direct-to-claude-and-chatgpt.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-08-sprinto-brings-grc-direct-to-claude-and-chatgpt.html</guid>
+    <description>Sprinto has unveiled Model Context Protocol integration, bringing automated GRC operations directly into conversational AI assistants like Claude and ChatGPT.</description>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+    <category>Security</category>
+  </item>
   <item>
     <title>200+ AI Services Fail China Security Audits in 2026</title>
     <link>https://aicybersecurity.news/posts/2026-12-06-200-ai-services-fail-china-security-audits-in-2026.html</link>
@@ -171,15 +181,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-19-public-sector-iso-27001-lessons-poland.html</guid>
     <description>Poland&apos;s Ministry of Digital Affairs has secured ISO 27001 certification, highlighting how public sector organizations can operationalize international security frameworks.</description>
     <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>How Modern GRC Ecosystems Tame Audit Sprawl</title>
-    <link>https://aicybersecurity.news/posts/2026-11-18-how-modern-grc-ecosystems-tame-audit-sprawl.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-18-how-modern-grc-ecosystems-tame-audit-sprawl.html</guid>
-    <description>Learn how modern GRC ecosystems streamline compliance, eliminate audit sprawl, and simplify evidence collection across SOC 2, ISO 27001, and CMMC.</description>
-    <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
     <category>Compliance</category>
   </item>
   </channel>
