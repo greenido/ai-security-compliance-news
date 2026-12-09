@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Rivvun AI Achieves SOC 2 Type II: Why It Matters</title>
+    <link>https://aicybersecurity.news/posts/2026-12-09-rivvun-ai-soc-2-type-ii-compliance.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-09-rivvun-ai-soc-2-type-ii-compliance.html</guid>
+    <description>Rivvun AI has completed its SOC 2 Type II compliance audit, marking an important step forward for enterprise AI security posture and third-party risk management.</description>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Sprinto Brings GRC Direct to Claude and ChatGPT</title>
     <link>https://aicybersecurity.news/posts/2026-12-08-sprinto-brings-grc-direct-to-claude-and-chatgpt.html</link>
@@ -173,14 +182,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-20-soc-2-automation-vanta-drata-secureframe.html</guid>
     <description>As compliance automation matures, platforms like Vanta, Drata, and Secureframe lead SOC 2 preparation. Here is how security leaders can evaluate their options.</description>
     <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Public Sector ISO 27001: Lessons from Poland</title>
-    <link>https://aicybersecurity.news/posts/2026-11-19-public-sector-iso-27001-lessons-poland.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-19-public-sector-iso-27001-lessons-poland.html</guid>
-    <description>Poland&apos;s Ministry of Digital Affairs has secured ISO 27001 certification, highlighting how public sector organizations can operationalize international security frameworks.</description>
-    <pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
     <category>Compliance</category>
   </item>
   </channel>
