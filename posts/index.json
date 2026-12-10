@@ -1,5 +1,30 @@
 [
   {
+    "title": "Rivvun AI Achieves SOC 2 Type II: Key Takeaways",
+    "slug": "2026-12-10-rivvun-ai-achieves-soc-2-type-ii-key-takeaways",
+    "date": "2026-12-10",
+    "excerpt": "Rivvun AI has completed its SOC 2 Type II audit. Here is an analysis of what continuous compliance and trust criteria mean for enterprise AI adoption.",
+    "tags": [
+      "SOC 2",
+      "Compliance",
+      "AI Security",
+      "Vendor Risk",
+      "Auditing"
+    ],
+    "categories": [
+      "AI",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 628,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1727434032773-af3cd98375ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxuZXVyYWwlMjBuZXR3b3JrJTIwYWJzdHJhY3QlMjBsaWdodHxlbnwxfDB8fHwxNzk2ODgwMDU1fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "A close up of a computer circuit board",
+      "credit": "Luke Jones",
+      "color": "#0c2659"
+    }
+  },
+  {
     "title": "Rivvun AI Achieves SOC 2 Type II: Why It Matters",
     "slug": "2026-12-09-rivvun-ai-soc-2-type-ii-compliance",
     "date": "2026-12-09",
