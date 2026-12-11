@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Streamlining SOC 2, HIPAA, and NIST Audit Readiness</title>
+    <link>https://aicybersecurity.news/posts/2026-12-11-streamlining-soc-2-hipaa-nist-audit-readiness.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-11-streamlining-soc-2-hipaa-nist-audit-readiness.html</guid>
+    <description>Audit Peak has introduced 18 free tools targeting frameworks like SOC 2, HIPAA, and NIST. Here is how compliance teams can turn readiness checklists into audit-grade controls.</description>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Compliance</category>
+    <category>IT Ops</category>
+  </item>
   <item>
     <title>Rivvun AI Achieves SOC 2 Type II: Key Takeaways</title>
     <link>https://aicybersecurity.news/posts/2026-12-10-rivvun-ai-achieves-soc-2-type-ii-key-takeaways.html</link>
@@ -176,14 +185,6 @@
     <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Security</category>
-  </item>
-  <item>
-    <title>Bullish Secures Dual SOC 1 and SOC 2 Type 2 Badges</title>
-    <link>https://aicybersecurity.news/posts/2026-11-21-bullish-secures-dual-soc-1-soc-2-type-2-badges.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-21-bullish-secures-dual-soc-1-soc-2-type-2-badges.html</guid>
-    <description>Bullish attains SOC 1 Type 2 and SOC 2 Type 2 compliance, establishing verified assurance across financial reporting and IT security operations.</description>
-    <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Compliance</category>
   </item>
   </channel>
 </rss>

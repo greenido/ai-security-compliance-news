@@ -1,5 +1,30 @@
 [
   {
+    "title": "Streamlining SOC 2, HIPAA, and NIST Audit Readiness",
+    "slug": "2026-12-11-streamlining-soc-2-hipaa-nist-audit-readiness",
+    "date": "2026-12-11",
+    "excerpt": "Audit Peak has introduced 18 free tools targeting frameworks like SOC 2, HIPAA, and NIST. Here is how compliance teams can turn readiness checklists into audit-grade controls.",
+    "tags": [
+      "SOC 2",
+      "HIPAA",
+      "NIST",
+      "Compliance Automation",
+      "Audit Readiness"
+    ],
+    "categories": [
+      "Compliance",
+      "IT Ops"
+    ],
+    "hasCTA": true,
+    "wordCount": 651,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1596278857974-d9a99a2c38db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxFeGNlcnB0KiolM0F8ZW58MXwwfHx8MTc5Njk3Mzc1N3ww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "a walkway next to a body of water at night",
+      "credit": "Petr",
+      "color": "#8cc0f3"
+    }
+  },
+  {
     "title": "Rivvun AI Achieves SOC 2 Type II: Key Takeaways",
     "slug": "2026-12-10-rivvun-ai-achieves-soc-2-type-ii-key-takeaways",
     "date": "2026-12-10",
