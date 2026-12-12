@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Is SOC 2 Worth It? Evaluating Enterprise SaaS Security ROI</title>
+    <link>https://aicybersecurity.news/posts/2026-12-12-is-soc-2-worth-it-evaluating-enterprise-saas-security-roi.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-12-is-soc-2-worth-it-evaluating-enterprise-saas-security-roi.html</guid>
+    <description>Enterprise SaaS founders frequently debate whether SOC 2 is worth the heavy operational lift. We explore the real business ROI, audit overhead, and compliance strategies.</description>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Streamlining SOC 2, HIPAA, and NIST Audit Readiness</title>
     <link>https://aicybersecurity.news/posts/2026-12-11-streamlining-soc-2-hipaa-nist-audit-readiness.html</link>
@@ -176,15 +185,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>Compliance</category>
-  </item>
-  <item>
-    <title>AI Agents Find Zero-Day in Medical Software for Root Access</title>
-    <link>https://aicybersecurity.news/posts/2026-11-22-ai-agents-find-zero-day-medical-software-root-access.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-22-ai-agents-find-zero-day-medical-software-root-access.html</guid>
-    <description>Threat actors used autonomous AI agents to find a zero-day in MONAI Label and gain root access to a university server, signaling a new era of machine-speed attacks.</description>
-    <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Security</category>
   </item>
   </channel>
 </rss>
