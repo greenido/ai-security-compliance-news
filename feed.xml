@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Evaluating the Real ROI of SOC 2 for SaaS</title>
+    <link>https://aicybersecurity.news/posts/2026-12-13-evaluating-the-real-roi-of-soc-2-for-saas.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-13-evaluating-the-real-roi-of-soc-2-for-saas.html</guid>
+    <description>Enterprise SaaS founders and compliance leaders weigh the true ROI of SOC 2 audits against operational friction and enterprise sales enablement.</description>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Is SOC 2 Worth It? Evaluating Enterprise SaaS Security ROI</title>
     <link>https://aicybersecurity.news/posts/2026-12-12-is-soc-2-worth-it-evaluating-enterprise-saas-security-roi.html</link>
@@ -176,15 +185,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>IT Ops</category>
-  </item>
-  <item>
-    <title>Per Mar Achieves SOC 2 Type II: What It Means</title>
-    <link>https://aicybersecurity.news/posts/2026-11-24-per-mar-achieves-soc-2-type-ii-what-it-means.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-24-per-mar-achieves-soc-2-type-ii-what-it-means.html</guid>
-    <description>Per Mar Security Services has attained SOC 2 Type II compliance. Here is an analysis of why this milestone matters for vendor risk management and IT audits.</description>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
   </item>
   </channel>
 </rss>
