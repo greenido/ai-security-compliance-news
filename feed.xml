@@ -5,8 +5,16 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Why Metrica Software&apos;s SOC 2 Type II Matters</title>
+    <link>https://aicybersecurity.news/posts/2026-12-15-why-metrica-softwares-soc-2-type-ii-matters.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-15-why-metrica-softwares-soc-2-type-ii-matters.html</guid>
+    <description>Metrica Software has completed its SOC 2 Type II audit. Explore what this milestone means for Power BI data pipelines and enterprise vendor risk management.</description>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>StormBamboo Deploys Sliver in Flood Phish</title>
     <link>https://aicybersecurity.news/posts/2026-12-14-stormbamboo-deploys-sliver-flood-phish.html</link>
@@ -176,14 +184,6 @@
     <description>Upfluence has attained SOC 2 Type 2 certification for creator data security, highlighting a growing compliance focus in MarTech vendor risk management.</description>
     <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>SaaS Enterprise Growth Demands SOC 2 Type 2 Rigor</title>
-    <link>https://aicybersecurity.news/posts/2026-11-24-saas-enterprise-growth-demands-soc-2-type-2-rigor.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-24-saas-enterprise-growth-demands-soc-2-type-2-rigor.html</guid>
-    <description>As Upfluence achieves SOC 2 Type 2 compliance, enterprise demand is making rigorous audit validation a mandatory baseline for SaaS vendors.</description>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Compliance</category>
   </item>
   </channel>

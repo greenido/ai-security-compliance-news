@@ -1,5 +1,29 @@
 [
   {
+    "title": "Why Metrica Software's SOC 2 Type II Matters",
+    "slug": "2026-12-15-why-metrica-softwares-soc-2-type-ii-matters",
+    "date": "2026-12-15",
+    "excerpt": "Metrica Software has completed its SOC 2 Type II audit. Explore what this milestone means for Power BI data pipelines and enterprise vendor risk management.",
+    "tags": [
+      "SOC 2",
+      "Compliance",
+      "Power BI",
+      "Vendor Risk Management",
+      "Data Governance"
+    ],
+    "categories": [
+      "Compliance"
+    ],
+    "hasCTA": false,
+    "wordCount": 749,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1546414701-81cc6963c67f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxicnV0YWxpc3R8ZW58MXwwfHx8MTc5NzMzNTEzOHww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "landscape photography of gray concrete building",
+      "credit": "Simone Hutsch",
+      "color": "#c0d9d9"
+    }
+  },
+  {
     "title": "StormBamboo Deploys Sliver in Flood Phish",
     "slug": "2026-12-14-stormbamboo-deploys-sliver-flood-phish",
     "date": "2026-12-14",
