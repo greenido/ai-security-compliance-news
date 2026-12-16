@@ -8,6 +8,15 @@
     <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Cirra AI Earns SOC 2 Type 2 for Salesforce MCP Server</title>
+    <link>https://aicybersecurity.news/posts/2026-12-16-cirra-ai-soc-2-type-2-salesforce-mcp-server.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-16-cirra-ai-soc-2-type-2-salesforce-mcp-server.html</guid>
+    <description>Cirra AI has achieved SOC 2 Type 2 compliance for its Salesforce Admin MCP server, marking an important step forward for enterprise AI agent governance and security.</description>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+  </item>
+  <item>
     <title>SOC 2 Type 2 &amp; SOC 3: Key Lessons for SaaS Vendors</title>
     <link>https://aicybersecurity.news/posts/2026-12-16-soc-2-type-2-and-soc-3-lessons-for-saas-vendors.html</link>
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-16-soc-2-type-2-and-soc-3-lessons-for-saas-vendors.html</guid>
@@ -174,15 +183,6 @@
     <description>Legacy governance, risk, and compliance tooling was built for deterministic systems. Here is why enterprise risk models must evolve for artificial intelligence.</description>
     <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Upfluence Earns SOC 2 Type 2: Securing Creator Data</title>
-    <link>https://aicybersecurity.news/posts/2026-11-26-upfluence-earns-soc-2-type-2-creator-data-security.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-26-upfluence-earns-soc-2-type-2-creator-data-security.html</guid>
-    <description>Upfluence has earned SOC 2 Type 2 certification for creator data security. Here is what security and compliance teams need to know about vendor audits and data protection.</description>
-    <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
     <category>Compliance</category>
   </item>
   </channel>
