@@ -5,8 +5,16 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>SOC 2 Type 2 &amp; SOC 3: Key Lessons for SaaS Vendors</title>
+    <link>https://aicybersecurity.news/posts/2026-12-16-soc-2-type-2-and-soc-3-lessons-for-saas-vendors.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-16-soc-2-type-2-and-soc-3-lessons-for-saas-vendors.html</guid>
+    <description>CreditRiskMonitor.com&apos;s recent SOC 2 Type 2 and SOC 3 milestones showcase the growing necessity of transparent, continuous security attestations in B2B markets.</description>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Why Metrica Software&apos;s SOC 2 Type II Matters</title>
     <link>https://aicybersecurity.news/posts/2026-12-15-why-metrica-softwares-soc-2-type-ii-matters.html</link>
@@ -174,15 +182,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-26-upfluence-earns-soc-2-type-2-creator-data-security.html</guid>
     <description>Upfluence has earned SOC 2 Type 2 certification for creator data security. Here is what security and compliance teams need to know about vendor audits and data protection.</description>
     <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Upfluence SOC 2 Type 2: Why MarTech Trust Matters</title>
-    <link>https://aicybersecurity.news/posts/2026-11-25-upfluence-soc-2-type-2-martech-security.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-25-upfluence-soc-2-type-2-martech-security.html</guid>
-    <description>Upfluence has attained SOC 2 Type 2 certification for creator data security, highlighting a growing compliance focus in MarTech vendor risk management.</description>
-    <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>Compliance</category>
   </item>

@@ -1,5 +1,29 @@
 [
   {
+    "title": "SOC 2 Type 2 & SOC 3: Key Lessons for SaaS Vendors",
+    "slug": "2026-12-16-soc-2-type-2-and-soc-3-lessons-for-saas-vendors",
+    "date": "2026-12-16",
+    "excerpt": "CreditRiskMonitor.com's recent SOC 2 Type 2 and SOC 3 milestones showcase the growing necessity of transparent, continuous security attestations in B2B markets.",
+    "tags": [
+      "SOC 2",
+      "SOC 3",
+      "Compliance",
+      "Information Security",
+      "Audit"
+    ],
+    "categories": [
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 610,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxiYWxhbmNlJTIwb3JkZXIlMjBhcmNoaXRlY3R1cmV8ZW58MXwwfHx8MTc5NzQwNTIyMXww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "worm's-eye view photography of concrete building",
+      "credit": "Kimon Maritz",
+      "color": "#f3f3f3"
+    }
+  },
+  {
     "title": "Why Metrica Software's SOC 2 Type II Matters",
     "slug": "2026-12-15-why-metrica-softwares-soc-2-type-ii-matters",
     "date": "2026-12-15",
