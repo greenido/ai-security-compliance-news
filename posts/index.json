@@ -1,5 +1,25 @@
 [
   {
+    "title": "SOC 2 Draft Adds AI Governance to Security Audits",
+    "slug": "2026-12-17-soc-2-draft-adds-ai-governance-to-security-audits",
+    "date": "2026-12-17",
+    "excerpt": "A draft update to the SOC 2 framework brings AI governance into enterprise security audits. Here is what compliance officers must prepare for their next Type II review.",
+    "tags": [
+      "SOC 2",
+      "AI Governance",
+      "Compliance",
+      "Enterprise Security",
+      "Auditing"
+    ],
+    "categories": [
+      "AI",
+      "Security",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 656
+  },
+  {
     "title": "Cirra AI Earns SOC 2 Type 2 for Salesforce MCP Server",
     "slug": "2026-12-16-cirra-ai-soc-2-type-2-salesforce-mcp-server",
     "date": "2026-12-16",

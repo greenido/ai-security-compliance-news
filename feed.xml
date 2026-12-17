@@ -5,8 +5,18 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>SOC 2 Draft Adds AI Governance to Security Audits</title>
+    <link>https://aicybersecurity.news/posts/2026-12-17-soc-2-draft-adds-ai-governance-to-security-audits.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-17-soc-2-draft-adds-ai-governance-to-security-audits.html</guid>
+    <description>A draft update to the SOC 2 framework brings AI governance into enterprise security audits. Here is what compliance officers must prepare for their next Type II review.</description>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Cirra AI Earns SOC 2 Type 2 for Salesforce MCP Server</title>
     <link>https://aicybersecurity.news/posts/2026-12-16-cirra-ai-soc-2-type-2-salesforce-mcp-server.html</link>
@@ -173,15 +183,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-28-why-legacy-grc-fails-enterprise-ai-governance.html</guid>
     <description>Traditional GRC tools were built for static systems, not dynamic AI. Here is why legacy compliance frameworks are breaking down and how to adapt.</description>
     <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Why Legacy GRC Is Failing the Enterprise AI Era</title>
-    <link>https://aicybersecurity.news/posts/2026-11-27-why-legacy-grc-is-failing-the-enterprise-ai-era.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-27-why-legacy-grc-is-failing-the-enterprise-ai-era.html</guid>
-    <description>Legacy governance, risk, and compliance tooling was built for deterministic systems. Here is why enterprise risk models must evolve for artificial intelligence.</description>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Compliance</category>
   </item>
