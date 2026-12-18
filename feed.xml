@@ -5,8 +5,18 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Legal AI and SOC 2: Inside SMB Team&apos;s Security Audit</title>
+    <link>https://aicybersecurity.news/posts/2026-12-18-legal-ai-soc-2-smb-team-security-audit.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-18-legal-ai-soc-2-smb-team-security-audit.html</guid>
+    <description>With 360 Advanced auditing AI Workforce Pro, SMB Team achieves SOC 2 Type 1 compliance, setting a vital security benchmark for AI tools handling sensitive legal data.</description>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>SOC 2 Draft Adds AI Governance to Security Audits</title>
     <link>https://aicybersecurity.news/posts/2026-12-17-soc-2-draft-adds-ai-governance-to-security-audits.html</link>
@@ -174,15 +184,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth.html</guid>
     <description>Socify.ai hits 300 clients, highlighting growing adoption of AI-powered SOC 2 compliance automation across tech and security-focused organizations.</description>
     <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Why Legacy GRC Fails Enterprise AI Governance</title>
-    <link>https://aicybersecurity.news/posts/2026-11-28-why-legacy-grc-fails-enterprise-ai-governance.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-28-why-legacy-grc-fails-enterprise-ai-governance.html</guid>
-    <description>Traditional GRC tools were built for static systems, not dynamic AI. Here is why legacy compliance frameworks are breaking down and how to adapt.</description>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Compliance</category>
   </item>

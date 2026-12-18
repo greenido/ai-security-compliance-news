@@ -1,5 +1,31 @@
 [
   {
+    "title": "Legal AI and SOC 2: Inside SMB Team's Security Audit",
+    "slug": "2026-12-18-legal-ai-soc-2-smb-team-security-audit",
+    "date": "2026-12-18",
+    "excerpt": "With 360 Advanced auditing AI Workforce Pro, SMB Team achieves SOC 2 Type 1 compliance, setting a vital security benchmark for AI tools handling sensitive legal data.",
+    "tags": [
+      "SOC 2",
+      "Legal Tech",
+      "AI Security",
+      "Compliance Automation",
+      "Data Privacy"
+    ],
+    "categories": [
+      "AI",
+      "Security",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 685,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1727434032773-af3cd98375ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxuZXVyYWwlMjBuZXR3b3JrJTIwYWJzdHJhY3QlMjBsaWdodHxlbnwxfDB8fHwxNzk3NjIxNzQ4fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "A close up of a computer circuit board",
+      "credit": "Luke Jones",
+      "color": "#0c2659"
+    }
+  },
+  {
     "title": "SOC 2 Draft Adds AI Governance to Security Audits",
     "slug": "2026-12-17-soc-2-draft-adds-ai-governance-to-security-audits",
     "date": "2026-12-17",
