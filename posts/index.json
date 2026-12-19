@@ -1,5 +1,31 @@
 [
   {
+    "title": "Securing Legal AI: SOC 2 Type 1 Sets Baseline",
+    "slug": "2026-12-19-securing-legal-ai-soc-2-type-1-sets-baseline",
+    "date": "2026-12-19",
+    "excerpt": "As AI reshapes legal operations, SOC 2 Type 1 attestations validate essential baseline security controls for platforms handling confidential client information.",
+    "tags": [
+      "SOC 2",
+      "Legal Tech",
+      "AI Security",
+      "Compliance",
+      "Data Privacy"
+    ],
+    "categories": [
+      "AI",
+      "Security",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 656,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1727434032773-af3cd98375ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxuZXVyYWwlMjBuZXR3b3JrJTIwYWJzdHJhY3QlMjBsaWdodHxlbnwxfDB8fHwxNzk3NzA2Njc0fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "A close up of a computer circuit board",
+      "credit": "Luke Jones",
+      "color": "#0c2659"
+    }
+  },
+  {
     "title": "Legal AI and SOC 2: Inside SMB Team's Security Audit",
     "slug": "2026-12-18-legal-ai-soc-2-smb-team-security-audit",
     "date": "2026-12-18",

@@ -5,8 +5,18 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Securing Legal AI: SOC 2 Type 1 Sets Baseline</title>
+    <link>https://aicybersecurity.news/posts/2026-12-19-securing-legal-ai-soc-2-type-1-sets-baseline.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-19-securing-legal-ai-soc-2-type-1-sets-baseline.html</guid>
+    <description>As AI reshapes legal operations, SOC 2 Type 1 attestations validate essential baseline security controls for platforms handling confidential client information.</description>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Legal AI and SOC 2: Inside SMB Team&apos;s Security Audit</title>
     <link>https://aicybersecurity.news/posts/2026-12-18-legal-ai-soc-2-smb-team-security-audit.html</link>
@@ -177,15 +187,6 @@
     <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Security</category>
-  </item>
-  <item>
-    <title>AI SOC 2 Shift: Socify.ai Expansion Signals Growth</title>
-    <link>https://aicybersecurity.news/posts/2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-11-29-ai-soc-2-shift-socify-ai-expansion-signals-growth.html</guid>
-    <description>Socify.ai hits 300 clients, highlighting growing adoption of AI-powered SOC 2 compliance automation across tech and security-focused organizations.</description>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Compliance</category>
   </item>
   </channel>
 </rss>
