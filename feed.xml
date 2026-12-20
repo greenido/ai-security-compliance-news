@@ -5,8 +5,16 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Evaluating SOC 2 Platforms: Audit Readiness for 2027</title>
+    <link>https://aicybersecurity.news/posts/2026-12-20-evaluating-soc-2-platforms-audit-readiness-2027.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-20-evaluating-soc-2-platforms-audit-readiness-2027.html</guid>
+    <description>As SOC 2 platforms evolve for 2027, compliance teams must evaluate continuous control monitoring, multi-framework mapping, and Type II audit readiness.</description>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Securing Legal AI: SOC 2 Type 1 Sets Baseline</title>
     <link>https://aicybersecurity.news/posts/2026-12-19-securing-legal-ai-soc-2-type-1-sets-baseline.html</link>
@@ -178,15 +186,6 @@
     <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>Compliance</category>
-  </item>
-  <item>
-    <title>Weight2Shell: Hardware-Targeted AI Backdoors Exposed</title>
-    <link>https://aicybersecurity.news/posts/2026-12-01-weight2shell-hardware-targeted-ai-backdoors.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-01-weight2shell-hardware-targeted-ai-backdoors.html</guid>
-    <description>Researchers have disclosed Weight2Shell, demonstrating how identical AI model weights can produce different behavior on targeted hardware, challenging standard AI security assumptions.</description>
-    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Security</category>
   </item>
   </channel>
 </rss>

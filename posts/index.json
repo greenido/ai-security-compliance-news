@@ -1,5 +1,29 @@
 [
   {
+    "title": "Evaluating SOC 2 Platforms: Audit Readiness for 2027",
+    "slug": "2026-12-20-evaluating-soc-2-platforms-audit-readiness-2027",
+    "date": "2026-12-20",
+    "excerpt": "As SOC 2 platforms evolve for 2027, compliance teams must evaluate continuous control monitoring, multi-framework mapping, and Type II audit readiness.",
+    "tags": [
+      "SOC 2",
+      "Compliance Automation",
+      "Information Security",
+      "Audit Readiness",
+      "Trust Services Criteria"
+    ],
+    "categories": [
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 672,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1622737133809-d95047b9e673?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsfGVufDF8MHx8fDE3OTc3OTMwOTR8MA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "floating cubes and glowing yellow spheres",
+      "credit": "Sebastian Svenson",
+      "color": "#0c2626"
+    }
+  },
+  {
     "title": "Securing Legal AI: SOC 2 Type 1 Sets Baseline",
     "slug": "2026-12-19-securing-legal-ai-soc-2-type-1-sets-baseline",
     "date": "2026-12-19",
