@@ -1,5 +1,31 @@
 [
   {
+    "title": "SOC 2 Type I Meets AI: Inside Lewsearch's Audit Milestone",
+    "slug": "2026-12-21-soc-2-type-i-meets-ai-lewsearch-audit-milestone",
+    "date": "2026-12-21",
+    "excerpt": "Lewsearch achieves SOC 2 Type I compliance while expanding its five-model AI research suite, highlighting crucial security benchmarks for enterprise data.",
+    "tags": [
+      "SOC 2",
+      "AI Security",
+      "Compliance",
+      "Risk Management",
+      "Data Privacy"
+    ],
+    "categories": [
+      "AI",
+      "Compliance",
+      "IT Ops"
+    ],
+    "hasCTA": true,
+    "wordCount": 637,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1664329182818-f375993c0a00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwzfHxnZW9tZXRyaWN8ZW58MXwwfHx8MTc5Nzg5MTQ4OHww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "background pattern",
+      "credit": "BoliviaInteligente",
+      "color": "#590cd9"
+    }
+  },
+  {
     "title": "Evaluating SOC 2 Platforms: Audit Readiness for 2027",
     "slug": "2026-12-20-evaluating-soc-2-platforms-audit-readiness-2027",
     "date": "2026-12-20",

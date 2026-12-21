@@ -5,8 +5,18 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>SOC 2 Type I Meets AI: Inside Lewsearch&apos;s Audit Milestone</title>
+    <link>https://aicybersecurity.news/posts/2026-12-21-soc-2-type-i-meets-ai-lewsearch-audit-milestone.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-21-soc-2-type-i-meets-ai-lewsearch-audit-milestone.html</guid>
+    <description>Lewsearch achieves SOC 2 Type I compliance while expanding its five-model AI research suite, highlighting crucial security benchmarks for enterprise data.</description>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+    <category>IT Ops</category>
+  </item>
   <item>
     <title>Evaluating SOC 2 Platforms: Audit Readiness for 2027</title>
     <link>https://aicybersecurity.news/posts/2026-12-20-evaluating-soc-2-platforms-audit-readiness-2027.html</link>
@@ -177,15 +187,6 @@
     <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>IT Ops</category>
-  </item>
-  <item>
-    <title>Gate Achieves SOC 2 Type II: Key Compliance Lessons</title>
-    <link>https://aicybersecurity.news/posts/2026-12-02-gate-achieves-soc-2-type-ii-key-compliance-lessons.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-02-gate-achieves-soc-2-type-ii-key-compliance-lessons.html</guid>
-    <description>Gate has completed its independent SOC 2 Type II audit, validating operational controls. Discover practical takeaways for compliance teams elevating their security posture.</description>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
   </item>
   </channel>
 </rss>
