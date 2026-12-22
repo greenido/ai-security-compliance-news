@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Lewsearch Wins SOC 2 Type I for Multi-Model AI Suite</title>
+    <link>https://aicybersecurity.news/posts/2026-12-22-lewsearch-wins-soc-2-type-i-for-multi-model-ai-suite.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-22-lewsearch-wins-soc-2-type-i-for-multi-model-ai-suite.html</guid>
+    <description>Lewsearch has achieved SOC 2 Type I compliance for its multi-model AI and human research platform. Here is what compliance teams need to know for third-party risk management.</description>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>SOC 2 Type I Meets AI: Inside Lewsearch&apos;s Audit Milestone</title>
     <link>https://aicybersecurity.news/posts/2026-12-21-soc-2-type-i-meets-ai-lewsearch-audit-milestone.html</link>
@@ -178,15 +187,6 @@
     <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>Compliance</category>
-  </item>
-  <item>
-    <title>Critical WP Rocket Bug Under Active Attack: Patch Now</title>
-    <link>https://aicybersecurity.news/posts/2026-12-02-critical-wp-rocket-bug-under-active-attack-patch-now.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-02-critical-wp-rocket-bug-under-active-attack-patch-now.html</guid>
-    <description>A critical 9.8 CVSS flaw in the WP Rocket WordPress plugin is being actively exploited in the wild. Learn how CVE-2026-125812 enables RCE and what IT teams must do now.</description>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>IT Ops</category>
   </item>
   </channel>
 </rss>
