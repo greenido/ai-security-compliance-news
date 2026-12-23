@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI Penetration Tools Weaponized to Hijack Software Sites</title>
+    <link>https://aicybersecurity.news/posts/2026-12-23-ai-penetration-tools-weaponized-to-hijack-software-sites.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-23-ai-penetration-tools-weaponized-to-hijack-software-sites.html</guid>
+    <description>A Russian-language threat actor has weaponized AI-powered penetration testing tools to compromise major download portals and push remote access malware.</description>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+  </item>
   <item>
     <title>Lewsearch Wins SOC 2 Type I for Multi-Model AI Suite</title>
     <link>https://aicybersecurity.news/posts/2026-12-22-lewsearch-wins-soc-2-type-i-for-multi-model-ai-suite.html</link>
@@ -177,15 +186,6 @@
     <description>Unified auditing models are tackling audit fatigue by bridging SOC 2, ISO, PCI DSS, and AI governance into a cohesive, consolidated compliance strategy.</description>
     <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Gate Earns SOC 2 Type II: What It Means for Audits</title>
-    <link>https://aicybersecurity.news/posts/2026-12-03-gate-earns-soc-2-type-ii-compliance-audit-lessons.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-03-gate-earns-soc-2-type-ii-compliance-audit-lessons.html</guid>
-    <description>Gate has completed its independent SOC 2 Type II audit. Discover how continuous compliance frameworks help modern enterprises streamline audit readiness.</description>
-    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
     <category>Compliance</category>
   </item>
   </channel>

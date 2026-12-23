@@ -1,5 +1,30 @@
 [
   {
+    "title": "AI Penetration Tools Weaponized to Hijack Software Sites",
+    "slug": "2026-12-23-ai-penetration-tools-weaponized-to-hijack-software-sites",
+    "date": "2026-12-23",
+    "excerpt": "A Russian-language threat actor has weaponized AI-powered penetration testing tools to compromise major download portals and push remote access malware.",
+    "tags": [
+      "Artificial Intelligence",
+      "Malware",
+      "Cybersecurity",
+      "Threat Intelligence",
+      "Endpoint Security"
+    ],
+    "categories": [
+      "AI",
+      "Security"
+    ],
+    "hasCTA": false,
+    "wordCount": 660,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1624969862644-791f3dc98927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxicmVhY2h8ZW58MXwwfHx8MTc5ODA1NzA5OXww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "A person wearing fingerless gloves typing on a laptop on a dark surface",
+      "credit": "Towfiqu barbhuiya",
+      "color": "#262626"
+    }
+  },
+  {
     "title": "Lewsearch Wins SOC 2 Type I for Multi-Model AI Suite",
     "slug": "2026-12-22-lewsearch-wins-soc-2-type-i-for-multi-model-ai-suite",
     "date": "2026-12-22",
