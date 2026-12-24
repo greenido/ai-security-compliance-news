@@ -1,0 +1,38 @@
+{
+  "title": "Sustaining Dual Compliance: SOC 2 and ISO 27001",
+  "slug": "2026-12-24-sustaining-dual-compliance-soc-2-iso-27001",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-24T20:21:38.837Z",
+  "metaDescription": "Discover how businesses maintain multi-year SOC 2 Type 2 and ISO 27001 compliance, harmonizing audit controls across both leading security frameworks.",
+  "excerpt": "Wendt Partners achieves three consecutive years of dual SOC 2 Type 2 and ISO 27001 certifications. Learn practical strategies for ongoing compliance posture.",
+  "tags": [
+    "SOC 2",
+    "ISO 27001",
+    "Compliance Management",
+    "Information Security",
+    "Auditing"
+  ],
+  "categories": [
+    "Compliance"
+  ],
+  "content": "<p>Earning an initial cybersecurity compliance certification is often treated as a finish line. In reality, modern security operations demand sustained adherence. Demonstrating this operational maturity, business consulting firm Wendt Partners has achieved both SOC 2 Type 2 and ISO 27001 certifications for their third consecutive year, according to a recent report syndicated via <a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWhLVWNPM1o1Qi16U1VQQmpEam1DMXdDQ196OExiVFh3Y1pvS2pGVFhYS2pwa294MF9Uam9OUHdQN2JNTUtMVjYwOGdkUVJHUUVld2pReTFRNXV6U0VXRl8wZHU3SFhmRUMwNXpkazExRFhiTnRVSVM5d3FKMDRVVS1LREJtX0lCV2NBR01jMW5WSXBZQmFqN1hzLXpiTzRMR3Y5Y093ZXZ2dWY3MHE5STNNd2FtSk9mRS1nWmxxNWw4RWpacU5FcnRjaDZRYmFJNVE?oc=5\" rel=\"noopener noreferrer\">TradingView</a>. For compliance officers and security leaders, this multi-year track record illustrates what it takes to transition compliance from an ad hoc project into an embedded operational culture.</p><h2>The Dual-Framework Challenge: SOC 2 vs. ISO 27001</h2><p>While both frameworks provide enterprise assurance, they serve distinct purposes and evaluate environments through different lenses. ISO 27001 focuses on establishing, operating, and refining an Information Security Management System (ISMS). It emphasizes top-down governance, systematic risk assessments, and continual improvement across Annex A controls.</p><p>Conversely, a SOC 2 Type 2 examination evaluates internal controls mapped to the American Institute of CPAs (AICPA) Trust Services Criteria, most commonly Security, Availability, Processing Integrity, Confidentiality, and Privacy. Crucially, a Type 2 assessment examines operational effectiveness over an extended observation period, typically six to twelve months. Passing this examination over three consecutive years validates that an organization does not merely draft sound policies on paper, but consistently enforces them day in and day out.</p><h2>Harmonizing Overlapping Controls to Prevent Audit Fatigue</h2><p>Maintaining both standards year after year introduces substantial risk of audit fatigue if teams treat them as disconnected initiatives. Fortunately, a massive degree of overlap exists between ISO 27001 controls and the SOC 2 Common Criteria (CC series). Forward-thinking compliance programs map shared controls directly to avoid duplicate evidence collection.</p><ul><li><strong>Access Control &amp; Identity Management:</strong> Both standards require robust identity lifecycle processes. Implementing multi-factor authentication (MFA), least privilege access, and quarterly access reviews satisfies both ISO 27001 Clause A.9/A.5 and SOC 2 Common Criteria CC6.1-CC6.3.</li><li><strong>Change Management &amp; System Operations:</strong> Enforcing automated pipeline testing, segregation of duties, and peer review logs aligns with ISO 27001 operational controls as well as SOC 2 CC8.1 change management principles.</li><li><strong>Risk Assessment &amp; Incident Response:</strong> The risk treatment methodology mandatory under ISO 27001 Section 6 provides structured evidence directly applicable to the risk assessment requirements defined in SOC 2 CC3.1-CC3.4.</li><li><strong>Cross-Standard Synergy:</strong> Organizations targeting additional frameworks such as HIPAA or CMMC can leverage this dual baseline, as their safeguard specifications heavily parallel the core tenets of ISO 27001 and SOC 2.</li></ul><h2>Actionable Strategies for Multi-Year Compliance Retention</h2><p>Retaining dual certification over a three-year span requires structured operational habits rather than periodic scrambles before the auditor arrives.</p><ol><li><strong>Automate Continuous Evidence Gathering:</strong> Relying on manual screenshots guarantees gaps during extended SOC 2 observation windows. Integrate automated monitoring into identity providers, cloud infrastructure, and version control tools to capture tamper-evident configurations continuously.</li><li><strong>Treat Internal Audits as Operational Health Checks:</strong> ISO 27001 mandates regular internal audits. Compliance teams should use these milestones to vigorously test SOC 2 controls, ensuring that anomalies are remediated long before the formal external attestation period closes.</li><li><strong>Standardize Vendor Risk Management:</strong> Third-party relationships represent significant audit scrutiny. Establish unified assessment questionnaires and continuous vendor monitoring to satisfy both ISO 27001 supplier relationship rules and SOC 2 CC9.2 third-party oversight.</li></ol><p>Achieving recurring compliance demonstrates that risk reduction and business growth can reinforce one another. For organizations seeking to streamline these complex processes and eliminate manual audit tracking, modern compliance automation and managed IT solutions from partners like <a href=\"https://espressolabs.com?utm=aicybersecuritynews\" rel=\"noopener noreferrer\">Espresso Labs</a> offer a scalable path toward continuous audit readiness across SOC 2, ISO 27001, and adjacent industry frameworks.</p>",
+  "hasCTA": true,
+  "wordCount": 575,
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWhLVWNPM1o1Qi16U1VQQmpEam1DMXdDQ196OExiVFh3Y1pvS2pGVFhYS2pwa294MF9Uam9OUHdQN2JNTUtMVjYwOGdkUVJHUUVld2pReTFRNXV6U0VXRl8wZHU3SFhmRUMwNXpkazExRFhiTnRVSVM5d3FKMDRVVS1LREJtX0lCV2NBR01jMW5WSXBZQmFqN1hzLXpiTzRMR3Y5Y093ZXZ2dWY3MHE5STNNd2FtSk9mRS1nWmxxNWw4RWpacU5FcnRjaDZRYmFJNVE?oc=5",
+  "sourceName": "Google News",
+  "sourceTitle": "Wendt Partners Secures SOC 2 Type 2 and ISO 27001 for Third Straight Year - TradingView",
+  "heroImage": {
+    "url": "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxiYWxhbmNlJTIwb3JkZXIlMjBhcmNoaXRlY3R1cmV8ZW58MXwwfHx8MTc5ODE0MzY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "smallUrl": "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxiYWxhbmNlJTIwb3JkZXIlMjBhcmNoaXRlY3R1cmV8ZW58MXwwfHx8MTc5ODE0MzY5OHww&ixlib=rb-4.1.0&q=80&w=400",
+    "thumbUrl": "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxiYWxhbmNlJTIwb3JkZXIlMjBhcmNoaXRlY3R1cmV8ZW58MXwwfHx8MTc5ODE0MzY5OHww&ixlib=rb-4.1.0&q=80&w=200",
+    "alt": "worm's-eye view photography of concrete building",
+    "credit": "Kimon Maritz",
+    "creditUrl": "https://unsplash.com/@kimonmaritz?utm_source=ai_security_blog&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/worms-eye-view-photography-of-concrete-building-mQiZnKwGXW0?utm_source=ai_security_blog&utm_medium=referral",
+    "blurHash": "LSO|Rz8^V@of%htSogazt7kCWCog",
+    "color": "#f3f3f3",
+    "width": 5064,
+    "height": 3376,
+    "query": "balance order architecture"
+  }
+}
