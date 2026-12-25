@@ -5,8 +5,16 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Automating Vendor SOC 2 Analysis for Modern TPRM</title>
+    <link>https://aicybersecurity.news/posts/2026-12-25-automating-vendor-soc-2-analysis-for-modern-tprm.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-25-automating-vendor-soc-2-analysis-for-modern-tprm.html</guid>
+    <description>Manual SOC 2 reviews can paralyze compliance teams. Explore how automated TPRM tools extract critical vendor risks, audit exceptions, and CUECs in minutes.</description>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Sustaining Dual Compliance: SOC 2 and ISO 27001</title>
     <link>https://aicybersecurity.news/posts/2026-12-24-sustaining-dual-compliance-soc-2-iso-27001.html</link>
@@ -178,14 +186,6 @@
     <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Security</category>
-  </item>
-  <item>
-    <title>Zero Exceptions: Inside Payrails&apos; SOC 2 Type II Audit</title>
-    <link>https://aicybersecurity.news/posts/2026-12-05-zero-exceptions-inside-payrails-soc-2-type-ii-audit.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-05-zero-exceptions-inside-payrails-soc-2-type-ii-audit.html</guid>
-    <description>Payrails recently achieved a clean SOC 2 Type II audit report with zero exceptions, establishing a high benchmark for continuous security and modern fintech compliance.</description>
-    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Compliance</category>
   </item>
   </channel>
 </rss>

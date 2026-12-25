@@ -1,5 +1,29 @@
 [
   {
+    "title": "Automating Vendor SOC 2 Analysis for Modern TPRM",
+    "slug": "2026-12-25-automating-vendor-soc-2-analysis-for-modern-tprm",
+    "date": "2026-12-25",
+    "excerpt": "Manual SOC 2 reviews can paralyze compliance teams. Explore how automated TPRM tools extract critical vendor risks, audit exceptions, and CUECs in minutes.",
+    "tags": [
+      "TPRM",
+      "SOC 2",
+      "Compliance Automation",
+      "Vendor Risk Management",
+      "Information Security"
+    ],
+    "categories": [
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 646,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1681581565914-a00677edee63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwyfHxnZW9tZXRyaWMlMjBsaWdodHxlbnwxfDB8fHwxNzk4MjI5OTY5fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "a ceiling that has lights on it",
+      "credit": "Brian McGowan",
+      "color": "#59260c"
+    }
+  },
+  {
     "title": "Sustaining Dual Compliance: SOC 2 and ISO 27001",
     "slug": "2026-12-24-sustaining-dual-compliance-soc-2-iso-27001",
     "date": "2026-12-24",
