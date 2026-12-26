@@ -1,5 +1,30 @@
 [
   {
+    "title": "Passing Security Questionnaires Without a SOC 2 Report",
+    "slug": "2026-12-26-passing-security-questionnaires-without-a-soc-2-report",
+    "date": "2026-12-26",
+    "excerpt": "Lacking a SOC 2 report doesn't mean losing enterprise deals. Discover how to provide compensating controls, build an evidence package, and satisfy vendor security reviews.",
+    "tags": [
+      "SOC 2",
+      "Compliance",
+      "Vendor Risk Management",
+      "Information Security",
+      "Enterprise Sales"
+    ],
+    "categories": [
+      "Security",
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 647,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1494861895304-fb272971c078?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwyfHxzdG9uZXxlbnwxfDB8fHwxNzk4MzEyMzU1fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "closeup photo of assorted-color stone lot",
+      "credit": "Scott Webb",
+      "color": "#a6a6a6"
+    }
+  },
+  {
     "title": "Automating Vendor SOC 2 Analysis for Modern TPRM",
     "slug": "2026-12-25-automating-vendor-soc-2-analysis-for-modern-tprm",
     "date": "2026-12-25",

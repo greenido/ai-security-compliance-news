@@ -5,8 +5,17 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Passing Security Questionnaires Without a SOC 2 Report</title>
+    <link>https://aicybersecurity.news/posts/2026-12-26-passing-security-questionnaires-without-a-soc-2-report.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-26-passing-security-questionnaires-without-a-soc-2-report.html</guid>
+    <description>Lacking a SOC 2 report doesn&apos;t mean losing enterprise deals. Discover how to provide compensating controls, build an evidence package, and satisfy vendor security reviews.</description>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Automating Vendor SOC 2 Analysis for Modern TPRM</title>
     <link>https://aicybersecurity.news/posts/2026-12-25-automating-vendor-soc-2-analysis-for-modern-tprm.html</link>
@@ -176,15 +185,6 @@
     <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Compliance</category>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>200+ AI Services Fail China Security Audits in 2026</title>
-    <link>https://aicybersecurity.news/posts/2026-12-06-200-ai-services-fail-china-security-audits-in-2026.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-06-200-ai-services-fail-china-security-audits-in-2026.html</guid>
-    <description>In 2026 police inspections, over 200 AI services failed cybersecurity rules in China. Explore what this aggressive enforcement means for global compliance teams.</description>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
     <category>Security</category>
   </item>
   </channel>
