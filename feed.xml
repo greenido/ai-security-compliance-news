@@ -5,8 +5,18 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI Under Siege: LiteLLM Key Stolen with $1M Budget</title>
+    <link>https://aicybersecurity.news/posts/2026-12-28-ai-under-siege-litellm-key-stolen.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-28-ai-under-siege-litellm-key-stolen.html</guid>
+    <description>Broadcom researchers uncovered a campaign targeting AI infrastructure where an attacker stole a LiteLLM master key to create a $1M virtual key. Here is what IT teams need to know.</description>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+    <category>IT Ops</category>
+  </item>
   <item>
     <title>Nexi Payment Breach Hits 42,000 Transactions</title>
     <link>https://aicybersecurity.news/posts/2026-12-27-nexi-payment-breach-hits-42000-transactions.html</link>
@@ -173,15 +183,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-10-rivvun-ai-achieves-soc-2-type-ii-key-takeaways.html</guid>
     <description>Rivvun AI has completed its SOC 2 Type II audit. Here is an analysis of what continuous compliance and trust criteria mean for enterprise AI adoption.</description>
     <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Rivvun AI Achieves SOC 2 Type II: Why It Matters</title>
-    <link>https://aicybersecurity.news/posts/2026-12-09-rivvun-ai-soc-2-type-ii-compliance.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-09-rivvun-ai-soc-2-type-ii-compliance.html</guid>
-    <description>Rivvun AI has completed its SOC 2 Type II compliance audit, marking an important step forward for enterprise AI security posture and third-party risk management.</description>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI</category>
     <category>Compliance</category>
   </item>

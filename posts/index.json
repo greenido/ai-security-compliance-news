@@ -1,5 +1,31 @@
 [
   {
+    "title": "AI Under Siege: LiteLLM Key Stolen with $1M Budget",
+    "slug": "2026-12-28-ai-under-siege-litellm-key-stolen",
+    "date": "2026-12-28",
+    "excerpt": "Broadcom researchers uncovered a campaign targeting AI infrastructure where an attacker stole a LiteLLM master key to create a $1M virtual key. Here is what IT teams need to know.",
+    "tags": [
+      "AI Security",
+      "LiteLLM",
+      "Cloud Security",
+      "Credential Theft",
+      "Threat Intelligence"
+    ],
+    "categories": [
+      "AI",
+      "Security",
+      "IT Ops"
+    ],
+    "hasCTA": false,
+    "wordCount": 643,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1727434032773-af3cd98375ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxuZXVyYWwlMjBuZXR3b3JrJTIwYWJzdHJhY3QlMjBsaWdodHxlbnwxfDB8fHwxNzk4NTAyNDA3fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "A close up of a computer circuit board",
+      "credit": "Luke Jones",
+      "color": "#0c2659"
+    }
+  },
+  {
     "title": "Nexi Payment Breach Hits 42,000 Transactions",
     "slug": "2026-12-27-nexi-payment-breach-hits-42000-transactions",
     "date": "2026-12-27",
