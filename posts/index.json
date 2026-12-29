@@ -1,5 +1,29 @@
 [
   {
+    "title": "ISO 27001 vs SOC 2: Navigating 2022 and 2017 Standards",
+    "slug": "2026-12-29-iso-27001-vs-soc-2-navigating-standards",
+    "date": "2026-12-29",
+    "excerpt": "Deciding between ISO 27001 and SOC 2? Discover how to align the 2022 standard with 2017 criteria to eliminate redundant audits and strengthen enterprise security.",
+    "tags": [
+      "ISO 27001",
+      "SOC 2",
+      "Compliance Automation",
+      "Information Security",
+      "Auditing"
+    ],
+    "categories": [
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 668,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwxfHxiYWxhbmNlJTIwb3JkZXIlMjBhcmNoaXRlY3R1cmV8ZW58MXwwfHx8MTc5ODU4MDM2OXww&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "worm's-eye view photography of concrete building",
+      "credit": "Kimon Maritz",
+      "color": "#f3f3f3"
+    }
+  },
+  {
     "title": "AI Under Siege: LiteLLM Key Stolen with $1M Budget",
     "slug": "2026-12-28-ai-under-siege-litellm-key-stolen",
     "date": "2026-12-28",

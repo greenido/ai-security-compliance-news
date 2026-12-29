@@ -5,8 +5,16 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>ISO 27001 vs SOC 2: Navigating 2022 and 2017 Standards</title>
+    <link>https://aicybersecurity.news/posts/2026-12-29-iso-27001-vs-soc-2-navigating-standards.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-29-iso-27001-vs-soc-2-navigating-standards.html</guid>
+    <description>Deciding between ISO 27001 and SOC 2? Discover how to align the 2022 standard with 2017 criteria to eliminate redundant audits and strengthen enterprise security.</description>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>AI Under Siege: LiteLLM Key Stolen with $1M Budget</title>
     <link>https://aicybersecurity.news/posts/2026-12-28-ai-under-siege-litellm-key-stolen.html</link>
@@ -176,15 +184,6 @@
     <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
     <category>Compliance</category>
     <category>IT Ops</category>
-  </item>
-  <item>
-    <title>Rivvun AI Achieves SOC 2 Type II: Key Takeaways</title>
-    <link>https://aicybersecurity.news/posts/2026-12-10-rivvun-ai-achieves-soc-2-type-ii-key-takeaways.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-10-rivvun-ai-achieves-soc-2-type-ii-key-takeaways.html</guid>
-    <description>Rivvun AI has completed its SOC 2 Type II audit. Here is an analysis of what continuous compliance and trust criteria mean for enterprise AI adoption.</description>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <category>AI</category>
-    <category>Compliance</category>
   </item>
   </channel>
 </rss>
