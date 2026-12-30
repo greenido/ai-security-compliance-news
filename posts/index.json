@@ -1,5 +1,29 @@
 [
   {
+    "title": "Waystone Attains SOC 2 Type 1: Key Audit Lessons",
+    "slug": "2026-12-30-waystone-attains-soc-2-type-1-audit-lessons",
+    "date": "2026-12-30",
+    "excerpt": "Waystone has attained SOC 2 Type 1 compliance. Discover what this milestone means for security controls design and how teams can prepare for continuous auditing.",
+    "tags": [
+      "SOC 2",
+      "Compliance",
+      "Information Security",
+      "Audit Readiness",
+      "Risk Management"
+    ],
+    "categories": [
+      "Compliance"
+    ],
+    "hasCTA": true,
+    "wordCount": 670,
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1781444428425-ea379573e584?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTAyNDd8MHwxfHNlYXJjaHwzfHxzdG9uZSUyMGdlb21ldHJpY3xlbnwxfDB8fHwxNzk4NjY0MzA3fDA&ixlib=rb-4.1.0&q=80&w=400",
+      "alt": "Colorful abstract art with 'claude' text and floating spheres",
+      "credit": "Brecht Corbeel",
+      "color": "#d9c0a6"
+    }
+  },
+  {
     "title": "ISO 27001 vs SOC 2: Navigating 2022 and 2017 Standards",
     "slug": "2026-12-29-iso-27001-vs-soc-2-navigating-standards",
     "date": "2026-12-29",
