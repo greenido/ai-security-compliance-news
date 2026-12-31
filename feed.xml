@@ -5,8 +5,18 @@
     <link>https://aicybersecurity.news/</link>
     <description>AI-powered news and analysis on cybersecurity, compliance, and IT operations.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://aicybersecurity.news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Addlly AI Earns SOC 2 &amp; ISO 27001 for Enterprise Trust</title>
+    <link>https://aicybersecurity.news/posts/2026-12-31-addlly-ai-earns-soc-2-iso-27001-enterprise-trust.html</link>
+    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-31-addlly-ai-earns-soc-2-iso-27001-enterprise-trust.html</guid>
+    <description>Addlly AI achieves SOC 2 and ISO 27001 certification, highlighting how rigorous compliance frameworks are becoming essential for enterprise artificial intelligence adoption.</description>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+    <category>AI</category>
+    <category>Security</category>
+    <category>Compliance</category>
+  </item>
   <item>
     <title>Waystone Attains SOC 2 Type 1: Key Audit Lessons</title>
     <link>https://aicybersecurity.news/posts/2026-12-30-waystone-attains-soc-2-type-1-audit-lessons.html</link>
@@ -172,15 +182,6 @@
     <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-13-evaluating-the-real-roi-of-soc-2-for-saas.html</guid>
     <description>Enterprise SaaS founders and compliance leaders weigh the true ROI of SOC 2 audits against operational friction and enterprise sales enablement.</description>
     <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Security</category>
-    <category>Compliance</category>
-  </item>
-  <item>
-    <title>Is SOC 2 Worth It? Evaluating Enterprise SaaS Security ROI</title>
-    <link>https://aicybersecurity.news/posts/2026-12-12-is-soc-2-worth-it-evaluating-enterprise-saas-security-roi.html</link>
-    <guid isPermaLink="true">https://aicybersecurity.news/posts/2026-12-12-is-soc-2-worth-it-evaluating-enterprise-saas-security-roi.html</guid>
-    <description>Enterprise SaaS founders frequently debate whether SOC 2 is worth the heavy operational lift. We explore the real business ROI, audit overhead, and compliance strategies.</description>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
     <category>Security</category>
     <category>Compliance</category>
   </item>
